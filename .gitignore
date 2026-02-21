@@ -1,2 +1,33 @@
-.cache
-build
+# Build outputs
+build/
+out/
+x64/
+x86/
+Debug/
+Release/
+
+# CMake
+.cache/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+
+# Visual Studio
+.vs/
+*.vcxproj.user
+*.suo
+*.sdf
+*.opensdf
+*.db
+*.opendb
+*.ipch
+*.aps
+*.ncb
+*.pdb
+*.ilk
+*.obj
+*.log
+*.tlog
+*.idb
+*.exp
+*.lib
