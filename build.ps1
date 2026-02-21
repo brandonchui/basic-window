@@ -67,12 +67,6 @@ Write-Host "-- Building ..." -ForegroundColor Cyan
 cmake --build $buildDir
 if ($LASTEXITCODE -ne 0) { throw "Build failed" }
 
-# Copy shaders
-$shadersDir = "$root\shaders"
-if (!(Test-Path $shadersDir)) { New-Item -ItemType Directory -Path $shadersDir | Out-Null }
-Copy-Item "$shadersDir\*" $buildDir -Recurse -Force
-Write-Host "-- Shaders copied to build" -ForegroundColor Cyan
-
 Write-Host "-- Build succeeded" -ForegroundColor Green
 
 # Run
