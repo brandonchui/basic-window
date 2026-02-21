@@ -1,6 +1,6 @@
 # basic-window
 
-Minimal Win32 Window.
+Minimal Win32 Window for getting started with Direct 3D.
 
 ## Requirements
 
@@ -29,6 +29,8 @@ Generate a solution in the project root:
 
 Open `BasicWindow.sln` in Visual Studio. Right-click **BasicWindow** in Solution Explorer and select **Set as Startup Project**, then build and run as usual.
 
-## License
+## Shaders
+Files in the `shaders/` directory are automatically copied next to the executable on every build (CMake postbuild).
 
+## License
 MIT
